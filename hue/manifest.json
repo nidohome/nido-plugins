@@ -1,0 +1,25 @@
+{
+  "id": "hue",
+  "version": "1.0.0",
+  "author": "Nido",
+  "kind": "integration",
+  "permissions": [
+    "network"
+  ],
+  "main": "index.mjs",
+  "name": "Philips Hue",
+  "description": "Lampen an deiner Hue Bridge, lokal im Heimnetz.",
+  "config": [
+    {
+      "key": "ip",
+      "label": "IP der Bridge",
+      "type": "text",
+      "hint": "Leer lassen, dann sucht Nido sie beim Koppeln"
+    },
+    {
+      "key": "username",
+      "label": "Zugang (entsteht beim Koppeln)",
+      "type": "password"
+    }
+  ]
+}

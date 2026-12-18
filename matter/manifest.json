@@ -1,0 +1,20 @@
+{
+  "id": "matter",
+  "version": "1.0.0",
+  "author": "Nido",
+  "kind": "integration",
+  "permissions": [
+    "network"
+  ],
+  "main": "index.mjs",
+  "name": "Matter",
+  "description": "Matter-Geräte aller Marken über den Open Home Foundation Matter Server.",
+  "config": [
+    {
+      "key": "url",
+      "label": "Adresse des Matter-Servers",
+      "type": "text",
+      "default": "ws://127.0.0.1:5580/ws"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "wiz",
+  "version": "1.0.0",
+  "author": "Nido",
+  "kind": "integration",
+  "permissions": [
+    "network"
+  ],
+  "main": "index.mjs",
+  "name": "WiZ",
+  "description": "WiZ-Lampen und Steckdosen direkt im WLAN, ohne Cloud.",
+  "config": [
+    {
+      "key": "broadcast",
+      "label": "Suchadresse",
+      "type": "text",
+      "default": "255.255.255.255",
+      "hint": "Nur ändern, wenn Lampen in einem anderen Netz sind"
+    },
+    {
+      "key": "port",
+      "label": "Port",
+      "type": "number",
+      "default": 38899
+    }
+  ]
+}

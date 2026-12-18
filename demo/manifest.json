@@ -1,0 +1,11 @@
+{
+  "id": "demo",
+  "version": "1.0.0",
+  "author": "Nido",
+  "kind": "integration",
+  "permissions": [],
+  "main": "index.mjs",
+  "name": "Simulator",
+  "description": "Ausgedachte Geräte zum Ausprobieren, ganz ohne Hardware.",
+  "config": []
+}

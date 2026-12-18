@@ -1,0 +1,24 @@
+{
+  "id": "nuki",
+  "version": "1.0.0",
+  "author": "Nido",
+  "kind": "integration",
+  "permissions": [
+    "network"
+  ],
+  "main": "index.mjs",
+  "name": "Nuki",
+  "description": "Nuki-Schlösser über die Nuki Bridge (lokale HTTP-API).",
+  "config": [
+    {
+      "key": "ip",
+      "label": "IP der Bridge",
+      "type": "text"
+    },
+    {
+      "key": "token",
+      "label": "API-Token",
+      "type": "password"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "govee",
+  "version": "1.0.0",
+  "author": "Nido",
+  "kind": "integration",
+  "permissions": [
+    "network"
+  ],
+  "main": "index.mjs",
+  "name": "Govee",
+  "description": "Govee-Lampen mit eingeschalteter LAN-Steuerung (Govee Home App, Geräte-Einstellungen).",
+  "config": []
+}

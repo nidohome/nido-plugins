@@ -1,0 +1,13 @@
+{
+  "id": "nas",
+  "version": "1.0.0",
+  "author": "Nido",
+  "kind": "integration",
+  "permissions": [
+    "network"
+  ],
+  "main": "index.mjs",
+  "name": "NAS",
+  "description": "Zeigt, ob das NAS an ist und wie voll es ist, und weckt es auf (Wake-on-LAN).",
+  "config": []
+}

@@ -1,0 +1,13 @@
+{
+  "id": "shelly",
+  "version": "1.0.0",
+  "author": "Nido",
+  "kind": "integration",
+  "permissions": [
+    "network"
+  ],
+  "main": "index.mjs",
+  "name": "Shelly",
+  "description": "Schalter, Steckdosen, Dimmer und Rollos der Generationen 1 bis 4.",
+  "config": []
+}

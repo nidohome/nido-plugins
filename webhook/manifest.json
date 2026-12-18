@@ -1,0 +1,13 @@
+{
+  "id": "webhook",
+  "version": "1.0.0",
+  "author": "Nido",
+  "kind": "integration",
+  "permissions": [
+    "network"
+  ],
+  "main": "index.mjs",
+  "name": "Webhook",
+  "description": "Eigene Geräte mit zwei Web-Adressen: eine für an, eine für aus.",
+  "config": []
+}
