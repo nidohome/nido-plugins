@@ -1,0 +1,7 @@
+{
+ "Zeigt, ob das NAS an ist und wie voll es ist, und weckt es auf (Wake-on-LAN).": "Shows whether the NAS is on and how full it is, and wakes it up (Wake-on-LAN).",
+ "Das NAS ist aus oder nicht im Netz": "The NAS is off or not on the network",
+ "Zum Aufwecken fehlt die MAC-Adresse": "The MAC address is missing for waking it up",
+ "Gib die IP-Adresse des NAS ein": "Enter the NAS's IP address",
+ "Die MAC-Adresse hat 12 Zeichen, z. B. 00:11:32:AB:CD:EF": "The MAC address has 12 characters, e.g. 00:11:32:AB:CD:EF"
+}

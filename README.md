@@ -18,6 +18,7 @@ Die Plugins, die der [Nido Server](https://github.com/nidohome/nido-server) mitb
 ## Aufbau
 
 - `manifest.json`: Kennung, Version, Rechte und Einstellungen. Der Ordner heißt wie die Kennung.
+- `lang/en.json` (und weitere Sprachen): Übersetzungen. Geschrieben wird auf Deutsch, der deutsche Text ist der Schlüssel: `{ "Die Lampe antwortet nicht": "The lamp isn't responding" }`. Das gilt für Name, Beschreibung und Felder im Manifest und für Fehlermeldungen. Platzhalter heißen `{0}`, `{1}`: `"Shelly: Fehler {0}": "Shelly: error {0}"`. Fehlt ein Eintrag, bleibt der deutsche Text stehen.
 - `index.mjs`: der Code. Er läuft in einem eigenen Prozess, darf ins Netzwerk und nur seinen eigenen Ordner lesen.
 
 Zum Entwickeln muss dieser Ordner neben `nido-server` liegen, dann findet ihn der Server von selbst.

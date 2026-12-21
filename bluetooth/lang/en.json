@@ -1,0 +1,14 @@
+{
+ "Philips-Hue-Lampen direkt per Bluetooth, ohne Bridge. Für Lampen in der Nähe eines Linux-Servers mit Bluetooth.": "Philips Hue lamps directly via Bluetooth, without a bridge. For lamps near a Linux server with Bluetooth.",
+ "Der Bluetooth-Dienst antwortet nicht": "The Bluetooth service isn't responding",
+ "Der Bluetooth-Dienst lässt Nido nicht hinein": "The Bluetooth service doesn't let Nido in",
+ "Zeit abgelaufen": "Time's up",
+ "Unbekanntes Objekt": "Unknown object",
+ "Der Bluetooth-Dienst ist weg": "The Bluetooth service is gone",
+ "{0}. Bluetooth geht nur auf einem Linux-Rechner mit Bluetooth. Im Docker-Container braucht es dafür /run/dbus (siehe Anleitung).": "{0}. Bluetooth only works on a Linux computer with Bluetooth. In the Docker container it needs /run/dbus (see the guide).",
+ "Dieser Rechner hat kein Bluetooth. Ein USB-Stick mit Bluetooth reicht.": "This computer has no Bluetooth. A USB Bluetooth stick is enough.",
+ "Die Lampe ist außer Reichweite": "The lamp is out of range",
+ "Das ist keine Hue-Lampe mit Bluetooth-Steuerung": "That's not a Hue lamp with Bluetooth control",
+ "Die Lampe ist nicht gekoppelt. {0}": "The lamp isn't paired. {0}",
+ "Mach die Lampe in der Hue-App sichtbar (Einstellungen, Sprachassistenten, Amazon Alexa oder Google Home, „Sichtbar machen“) oder schalte sie aus und wieder ein. Danach hat Nido ein paar Minuten Zeit zum Koppeln.": "Make the lamp visible in the Hue app (Settings, Voice assistants, Amazon Alexa or Google Home, “Make visible”) or turn it off and on again. Nido then has a few minutes to pair."
+}

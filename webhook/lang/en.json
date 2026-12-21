@@ -1,0 +1,8 @@
+{
+ "Eigene Geräte mit zwei Web-Adressen: eine für an, eine für aus.": "Your own devices with two web addresses: one for on, one for off.",
+ "Für diese Aktion ist keine Adresse hinterlegt": "No address is set for this action",
+ "Die Adresse antwortet nicht": "The address isn't responding",
+ "Die Adresse antwortet mit Fehler {0}": "The address answers with error {0}",
+ "Gib dem Gerät einen Namen": "Give the device a name",
+ "Beide Adressen müssen mit http:// oder https:// anfangen": "Both addresses must start with http:// or https://"
+}

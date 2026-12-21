@@ -1,0 +1,10 @@
+{
+ "Nuki-Schlösser über die Nuki Bridge (lokale HTTP-API).": "Nuki locks via the Nuki Bridge (local HTTP API).",
+ "IP der Bridge": "Bridge IP",
+ "Trag zuerst IP und API-Token der Nuki Bridge ein": "Enter the Nuki Bridge's IP and API token first",
+ "Die Nuki Bridge antwortet nicht": "The Nuki Bridge isn't responding",
+ "Der Nuki API-Token stimmt nicht": "The Nuki API token is wrong",
+ "Nuki: Fehler {0}": "Nuki: error {0}",
+ "Die Bridge kennt dieses Schloss nicht mehr": "The bridge no longer knows this lock",
+ "Das Schloss hat den Befehl nicht bestätigt": "The lock didn't confirm the command"
+}

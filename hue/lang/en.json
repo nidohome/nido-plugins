@@ -1,0 +1,11 @@
+{
+ "Lampen an deiner Hue Bridge, lokal im Heimnetz.": "Lamps on your Hue Bridge, locally on your home network.",
+ "IP der Bridge": "Bridge IP",
+ "Leer lassen, dann sucht Nido sie beim Koppeln": "Leave empty and Nido finds it when pairing",
+ "Zugang (entsteht beim Koppeln)": "Access (created when pairing)",
+ "Die Hue Bridge antwortet nicht": "The Hue Bridge isn't responding",
+ "Die Hue Bridge ist noch nicht gekoppelt": "The Hue Bridge isn't paired yet",
+ "Die Bridge kennt diese Lampe nicht mehr": "The bridge no longer knows this lamp",
+ "Die Lampe hat keinen Strom": "The lamp has no power",
+ "Keine Hue Bridge gefunden. Trag die IP-Adresse von Hand ein.": "No Hue Bridge found. Enter the IP address by hand."
+}

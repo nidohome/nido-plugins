@@ -1,0 +1,8 @@
+{
+ "Matter-Geräte aller Marken über den Open Home Foundation Matter Server.": "Matter devices of all brands via the Open Home Foundation Matter Server.",
+ "Adresse des Matter-Servers": "Matter server address",
+ "Der Matter-Server antwortet nicht": "The Matter server isn't responding",
+ "Gerät ist laut Matter-Server offline": "The Matter server says the device is offline",
+ "Gib den Matter-Code vom Gerät ein": "Enter the device's Matter code",
+ "{0}. Der Matter-Server hat kein Bluetooth, er kann nur Geräte koppeln, die schon im WLAN sind.": "{0}. The Matter server has no Bluetooth, it can only pair devices that are already on the Wi-Fi."
+}
