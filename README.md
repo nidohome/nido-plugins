@@ -4,6 +4,7 @@ Die Plugins, die der [Nido Server](https://github.com/nidohome/nido-server) mitb
 
 | Plugin | Wofür |
 | --- | --- |
+| [`bluetooth`](bluetooth/) Bluetooth | Philips-Hue-Lampen direkt per Bluetooth, ohne Bridge. Braucht einen Linux-Rechner mit Bluetooth. |
 | [`demo`](demo/) Simulator | Ausgedachte Geräte zum Ausprobieren, ganz ohne Hardware. |
 | [`govee`](govee/) Govee | Govee-Lampen mit eingeschalteter LAN-Steuerung (Govee Home App, Geräte-Einstellungen). |
 | [`hue`](hue/) Philips Hue | Lampen an deiner Hue Bridge, lokal im Heimnetz. |
@@ -20,3 +21,13 @@ Die Plugins, die der [Nido Server](https://github.com/nidohome/nido-server) mitb
 - `index.mjs`: der Code. Er läuft in einem eigenen Prozess, darf ins Netzwerk und nur seinen eigenen Ordner lesen.
 
 Zum Entwickeln muss dieser Ordner neben `nido-server` liegen, dann findet ihn der Server von selbst.
+
+## Bluetooth
+
+Das Plugin `bluetooth` spricht mit BlueZ, dem Bluetooth-Dienst von Linux, über den Systembus (D-Bus). Der kleine Client dafür steckt in `bluetooth/dbus.mjs`, ohne fremde Pakete.
+
+- Läuft auf Linux mit Bluetooth: Homeserver, Mini-PC, Raspberry Pi, Nido OS. Auf macOS, Windows und den meisten NAS gibt es kein BlueZ.
+- Im Docker-Container braucht es `/run/dbus:/run/dbus:ro` (steht auskommentiert in `nido-server/deploy/docker-compose.yml`).
+- Hue-Lampen lassen sich nur koppeln, solange sie sichtbar sind: in der Hue-App unter Einstellungen, Sprachassistenten (Amazon Alexa oder Google Home), oder kurz nach dem Einschalten.
+- Reichweite etwa ein Raum. Jede Lampe hält genau eine Verbindung, Szenen über viele Lampen laufen über die Bridge stabiler.
+- Getestet gegen ein nachgebautes BlueZ (`nido-server/server/test/bluetooth.test.ts`), noch nicht mit echten Lampen.

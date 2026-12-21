@@ -1,0 +1,13 @@
+{
+  "id": "bluetooth",
+  "version": "1.0.0",
+  "author": "Nido",
+  "kind": "integration",
+  "permissions": [
+    "bluetooth"
+  ],
+  "main": "index.mjs",
+  "name": "Bluetooth",
+  "description": "Philips-Hue-Lampen direkt per Bluetooth, ohne Bridge. Für Lampen in der Nähe eines Linux-Servers mit Bluetooth.",
+  "config": []
+}
