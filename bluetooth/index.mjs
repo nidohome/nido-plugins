@@ -44,8 +44,8 @@ let agent = false;
 async function ensureAgent(ctx) {
   if (agent) return;
   const b = await connect(ctx);
-  b.serve('/io/nidohome/agent', () => ({ body: [] }));
-  await call(ctx, '/org/bluez', 'org.bluez.AgentManager1', 'RegisterAgent', 'os', ['/io/nidohome/agent', 'NoInputNoOutput']).catch((e) => { if (!/AlreadyExists/.test(e.name)) throw e; });
+  b.serve('/org/nidohome/agent', () => ({ body: [] }));
+  await call(ctx, '/org/bluez', 'org.bluez.AgentManager1', 'RegisterAgent', 'os', ['/org/nidohome/agent', 'NoInputNoOutput']).catch((e) => { if (!/AlreadyExists/.test(e.name)) throw e; });
   agent = true;
 }
 /** Koppelt eine Lampe. Das klappt nur, solange sie sichtbar ist. */
