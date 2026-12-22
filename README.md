@@ -32,3 +32,7 @@ Das Plugin `bluetooth` spricht mit BlueZ, dem Bluetooth-Dienst von Linux, über 
 - Hue-Lampen lassen sich nur koppeln, solange sie sichtbar sind: in der Hue-App unter Einstellungen, Sprachassistenten (Amazon Alexa oder Google Home), oder kurz nach dem Einschalten.
 - Reichweite etwa ein Raum. Jede Lampe hält genau eine Verbindung, Szenen über viele Lampen laufen über die Bridge stabiler.
 - Getestet gegen ein nachgebautes BlueZ (`nido-server/server/test/bluetooth.test.ts`), noch nicht mit echten Lampen.
+
+## Lizenz
+
+[MIT](LICENSE). Kopieren, ändern und weitergeben ist erlaubt, auch als Grundlage für eigene Plugins.
