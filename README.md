@@ -35,6 +35,10 @@ The `bluetooth` plugin talks to BlueZ, the Linux Bluetooth service, over the sys
 - The range is about one room. Each lamp holds exactly one connection, so scenes with many lamps are more reliable through the bridge.
 - Tested against a simulated BlueZ (`nido-server/server/test/bluetooth.test.ts`), not yet with real lamps.
 
+## Contributing
+
+Bug reports, plugins, themes, code and test reports are welcome. The [contributing guide](https://github.com/nidohome/.github/blob/main/CONTRIBUTING.md) shows how to start, and you can reach us on [Discord](https://discord.gg/mFAbaxENmp).
+
 ## License
 
 [MIT](LICENSE). You may copy, change and share this, also as a base for your own plugins.
