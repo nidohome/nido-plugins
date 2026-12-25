@@ -1,38 +1,40 @@
 # Nido Plugins
 
-Die Plugins, die der [Nido Server](https://github.com/nidohome/nido-server) mitbringt. Jeder Ordner ist ein Plugin.
+The plugins that ship with the [Nido Server](https://github.com/nidohome/nido-server). Each folder is one plugin.
 
-| Plugin | Wofür |
+| Plugin | What it does |
 | --- | --- |
-| [`bluetooth`](bluetooth/) Bluetooth | Philips-Hue-Lampen direkt per Bluetooth, ohne Bridge. Braucht einen Linux-Rechner mit Bluetooth. |
-| [`demo`](demo/) Simulator | Ausgedachte Geräte zum Ausprobieren, ganz ohne Hardware. |
-| [`govee`](govee/) Govee | Govee-Lampen mit eingeschalteter LAN-Steuerung (Govee Home App, Geräte-Einstellungen). |
-| [`hue`](hue/) Philips Hue | Lampen an deiner Hue Bridge, lokal im Heimnetz. |
-| [`matter`](matter/) Matter | Matter-Geräte aller Marken über den Open Home Foundation Matter Server. |
-| [`nas`](nas/) NAS | Zeigt, ob das NAS an ist und wie voll es ist, und weckt es auf (Wake-on-LAN). |
-| [`nuki`](nuki/) Nuki | Nuki-Schlösser über die Nuki Bridge (lokale HTTP-API). |
-| [`shelly`](shelly/) Shelly | Schalter, Steckdosen, Dimmer und Rollos der Generationen 1 bis 4. |
-| [`webhook`](webhook/) Webhook | Eigene Geräte mit zwei Web-Adressen: eine für an, eine für aus. |
-| [`wiz`](wiz/) WiZ | WiZ-Lampen und Steckdosen direkt im WLAN, ohne Cloud. |
+| [`bluetooth`](bluetooth/) Bluetooth | Philips Hue lamps directly over Bluetooth, without a bridge. Needs a Linux machine with Bluetooth. |
+| [`demo`](demo/) Simulator | Made-up devices to try things out, with no hardware at all. |
+| [`govee`](govee/) Govee | Govee lamps with LAN control turned on (Govee Home app, device settings). |
+| [`hue`](hue/) Philips Hue | Lamps on your Hue Bridge, locally on your home network. |
+| [`matter`](matter/) Matter | Matter devices of all brands through the Open Home Foundation Matter Server. |
+| [`nas`](nas/) NAS | Shows whether the NAS is on and how full it is, and wakes it up (Wake-on-LAN). |
+| [`nuki`](nuki/) Nuki | Nuki locks through the Nuki Bridge (local HTTP API). |
+| [`shelly`](shelly/) Shelly | Switches, plugs, dimmers and blinds of generations 1 to 4. |
+| [`webhook`](webhook/) Webhook | Your own devices with two web addresses: one for on, one for off. |
+| [`wiz`](wiz/) WiZ | WiZ lamps and plugs directly on your Wi-Fi, without a cloud. |
 
-## Aufbau
+To build your own, start with [nido-plugin-template](https://github.com/nidohome/nido-plugin-template).
 
-- `manifest.json`: Kennung, Version, Rechte und Einstellungen. Der Ordner heißt wie die Kennung.
-- `lang/en.json` (und weitere Sprachen): Übersetzungen. Geschrieben wird auf Deutsch, der deutsche Text ist der Schlüssel: `{ "Die Lampe antwortet nicht": "The lamp isn't responding" }`. Das gilt für Name, Beschreibung und Felder im Manifest und für Fehlermeldungen. Platzhalter heißen `{0}`, `{1}`: `"Shelly: Fehler {0}": "Shelly: error {0}"`. Fehlt ein Eintrag, bleibt der deutsche Text stehen.
-- `index.mjs`: der Code. Er läuft in einem eigenen Prozess, darf ins Netzwerk und nur seinen eigenen Ordner lesen.
+## Structure
 
-Zum Entwickeln muss dieser Ordner neben `nido-server` liegen, dann findet ihn der Server von selbst.
+- `manifest.json`: id, version, permissions and settings. The folder has the same name as the id.
+- `lang/en.json` (and other languages): translations. Texts in this repo are written in German, and the German text is the key: `{ "Die Lampe antwortet nicht": "The lamp isn't responding" }`. This covers the name, description and fields in the manifest as well as error messages. Placeholders are `{0}`, `{1}`: `"Shelly: Fehler {0}": "Shelly: error {0}"`. If an entry is missing, the German text stays.
+- `index.mjs`: the code. It runs in its own process, may use the network and can only read its own folder.
+
+For development, keep this folder next to `nido-server` and the server finds it on its own.
 
 ## Bluetooth
 
-Das Plugin `bluetooth` spricht mit BlueZ, dem Bluetooth-Dienst von Linux, über den Systembus (D-Bus). Der kleine Client dafür steckt in `bluetooth/dbus.mjs`, ohne fremde Pakete.
+The `bluetooth` plugin talks to BlueZ, the Linux Bluetooth service, over the system bus (D-Bus). The small client for this is in `bluetooth/dbus.mjs` and uses no third-party packages.
 
-- Läuft auf Linux mit Bluetooth: Homeserver, Mini-PC, Raspberry Pi, Nido OS. Auf macOS, Windows und den meisten NAS gibt es kein BlueZ.
-- Im Docker-Container braucht es `/run/dbus:/run/dbus:ro` (steht auskommentiert in `nido-server/deploy/docker-compose.yml`).
-- Hue-Lampen lassen sich nur koppeln, solange sie sichtbar sind: in der Hue-App unter Einstellungen, Sprachassistenten (Amazon Alexa oder Google Home), oder kurz nach dem Einschalten.
-- Reichweite etwa ein Raum. Jede Lampe hält genau eine Verbindung, Szenen über viele Lampen laufen über die Bridge stabiler.
-- Getestet gegen ein nachgebautes BlueZ (`nido-server/server/test/bluetooth.test.ts`), noch nicht mit echten Lampen.
+- Runs on Linux with Bluetooth: home server, mini PC, Raspberry Pi, Nido OS. macOS, Windows and most NAS devices have no BlueZ.
+- In a Docker container it needs `/run/dbus:/run/dbus:ro` (commented out in `nido-server/deploy/docker-compose.yml`).
+- Hue lamps can only be paired while they are visible: in the Hue app under Settings, Voice assistants (Amazon Alexa or Google Home), or shortly after switching them on.
+- The range is about one room. Each lamp holds exactly one connection, so scenes with many lamps are more reliable through the bridge.
+- Tested against a simulated BlueZ (`nido-server/server/test/bluetooth.test.ts`), not yet with real lamps.
 
-## Lizenz
+## License
 
-[MIT](LICENSE). Kopieren, ändern und weitergeben ist erlaubt, auch als Grundlage für eigene Plugins.
+[MIT](LICENSE). You may copy, change and share this, also as a base for your own plugins.
